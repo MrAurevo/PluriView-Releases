@@ -33,7 +33,10 @@ Quotes in the Markets tab are not investment advice.
 
 3. Run it, then start **PluriView** from the Start menu. To update, run the newer installer over the existing install.
 
-Windows 10 or 11, x64, with the WebView2 Runtime (already present on an up-to-date Windows; otherwise `winget install -e --id Microsoft.EdgeWebView2Runtime`). The installer is not Authenticode-signed: if SmartScreen shows "Windows protected your PC", choose *More info* → *Run anyway*. That is a reputation warning, not an antivirus verdict.
+Windows 10 or 11, x64, with the WebView2 Runtime (already present on an up-to-date Windows; otherwise `winget install -e --id Microsoft.EdgeWebView2Runtime`).
+
+> [!NOTE]
+> **SmartScreen or antivirus warning?** The app is not code-signed, so Windows SmartScreen may warn about an unknown publisher, and an antivirus may flag it by mistake (false positive). Check that the file comes from the [releases](https://github.com/MrAurevo/PluriView-Releases/releases) and that its SHA-256 matches the one published there, then choose "More info" › "Run anyway". If it does not match, do not run it. Never turn off your antivirus for it: when in doubt, build it from source.
 
 **Updates.** At launch, then at the interval chosen in Settings (every 24 hours by default), PluriView reads `latest.json` from the latest release of this repository. If it is newer, a banner links to the release page. Nothing is downloaded or installed automatically; the check can be turned off in Settings.
 
@@ -48,6 +51,13 @@ See the [ViewKit README](https://github.com/MrAurevo/ViewKit#build-from-source):
 ## Security / Contributing
 
 Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/MrAurevo/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## Disclaimer
+
+> [!IMPORTANT]
+> **Provided as is, without warranty of any kind.** You use it at your own risk. To the extent permitted by law, the author is not liable for any damage or loss of data.
+>
+> **The only official downloads are the [releases of this repository](https://github.com/MrAurevo/PluriView-Releases/releases).** The author is not responsible for copies, modified versions or downloads offered anywhere else.
 
 ## License
 
